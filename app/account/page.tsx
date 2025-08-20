@@ -1,0 +1,1 @@
+export default function Account(){ return (<div className='space-y-2'><h1 className='text-2xl font-medium'>我的帳戶</h1><p>查看訂單、預約、保固（示意）。</p></div>); }

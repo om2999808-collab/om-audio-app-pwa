@@ -1,0 +1,1 @@
+export default function Checkout(){ return (<div className='space-y-2'><h1 className='text-2xl font-medium'>結帳</h1><p>可介接藍新 NewebPay / TapPay（示意）。</p></div>); }
